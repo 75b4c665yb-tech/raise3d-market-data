@@ -1,0 +1,10 @@
+# 本地测试缓存
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 临时文件
+*.tmp
+*.bak
+.DS_Store

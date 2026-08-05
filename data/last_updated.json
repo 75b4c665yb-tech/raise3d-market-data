@@ -1,0 +1,10 @@
+{
+  "fetchedAt": null,
+  "sources": ["3Dnatives", "3D Printing Industry", "Raise3D Blog", "UN Comtrade", "Wohlers Associates"],
+  "counts": {
+    "caseStudies": 0,
+    "headlines": 0,
+    "tradeStatsRecords": 0
+  },
+  "note": "首次部署占位,等待 GitHub Actions 首次跑批后填充实际数据"
+}
