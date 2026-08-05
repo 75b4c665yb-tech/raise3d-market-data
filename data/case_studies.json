@@ -1,6 +1,248 @@
 {
-  "fetchedAt": null,
-  "count": 0,
-  "items": [],
-  "note": "首次部署占位,等待 GitHub Actions 首次跑批"
+  "fetchedAt": "2026-08-05T02:30:19.363543+00:00",
+  "count": 22,
+  "items": [
+    {
+      "id": "3dnatives-1798206164",
+      "source": "3Dnatives",
+      "title": "La batterie zinc-ion imprimée en 3D de l’UCLA stocke 7 fois plus d’énergie",
+      "url": "https://www.3dnatives.com/batterie-zinc-ion-imprimee-en-3d-ucla-05082026/",
+      "summary": "Une équipe de recherche dirigée par l’UCLA a utilisé l’impression 3D pour fabriquer une électrode en carbone poreux qui permet à une batterie hybride au zinc-ion de stocker plus de sept fois la charge de dispositifs comparables, tout en conservant…",
+      "industry": "automotive",
+      "region": "Global",
+      "publishedAt": "Tue, 04 Aug 2026 22:00:03",
+      "fetchedAt": "2026-08-05T02:30:10.478657+00:00"
+    },
+    {
+      "id": "3dnatives-827861020",
+      "source": "3Dnatives",
+      "title": "Tout savoir sur l’impression 3D d’acier",
+      "url": "https://www.3dnatives.com/impression-3d-acier-15072024/",
+      "summary": "L’acier est un métal bien connu dans le secteur de la production industrielle et de l’impression 3D. Il s’agit d’un alliage à base de fer (Fe) avec d’autres éléments, principalement le carbone (C), mais aussi d’autres matériaux comme le zinc…",
+      "industry": "automotive",
+      "region": "Global",
+      "publishedAt": "Mon, 03 Aug 2026 22:01:10",
+      "fetchedAt": "2026-08-05T02:30:10.478901+00:00"
+    },
+    {
+      "id": "3dnatives-7171190864",
+      "source": "3Dnatives",
+      "title": "Craitor, l’entreprise à l’origine de FieldFab, une imprimante 3D destinée aux environnements extrêmes",
+      "url": "https://www.3dnatives.com/craitor-imprimante-3d-environnements-extremes-03082026/",
+      "summary": "L’année dernière, les troupes américaines ont démontré à quel point la fabrication additive avait progressé en imprimant avec succès en 3D des pièces destinées à des drones à l’intérieur d’un hélicoptère UH-60 Black Hawk en plein vol. Alors que l’appareil…",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Sun, 02 Aug 2026 22:02:48",
+      "fetchedAt": "2026-08-05T02:30:10.479028+00:00"
+    },
+    {
+      "id": "3dnatives-3769063119",
+      "source": "3Dnatives",
+      "title": "Du tissu rénal et hépatique bio-imprimé pour la première fois dans l’espace",
+      "url": "https://www.3dnatives.com/tissu-renal-et-hepatique-bio-imprime-espace-31072026/",
+      "summary": "L’entreprise américaine Auxilium Biotechnologies est parvenue à bio-imprimer du tissu rénal et hépatique dans l’espace pour la première fois. L’expérience a été réalisée à bord de la Station spatiale internationale (ISS) grâce à sa bio-imprimante orbitale AMP-1. Les échantillons sont…",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Thu, 30 Jul 2026 22:00:41",
+      "fetchedAt": "2026-08-05T02:30:10.479157+00:00"
+    },
+    {
+      "id": "3dnatives-9229340148",
+      "source": "3Dnatives",
+      "title": "Pourquoi l’industrie de la fabrication additive ne peut pas manquer le salon NPE2027",
+      "url": "https://www.3dnatives.com/salon-npe-2027-29062026/",
+      "summary": "Le secteur de la plasturgie évolue rapidement, et avec lui, les frontières de la production industrielle. Pour les entreprises de la fabrication additive, le rapprochement entre la transformation traditionnelle des plastiques et l’impression 3D devient un enjeu stratégique majeur. Alors…",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Thu, 30 Jul 2026 13:00:11",
+      "fetchedAt": "2026-08-05T02:30:10.479275+00:00"
+    },
+    {
+      "id": "3dnatives-6600697192",
+      "source": "3Dnatives",
+      "title": "Röben UG : le recyclage de l’isopropanol et le développement durable dans l’impression 3D",
+      "url": "https://www.3dnatives.com/roben-ug-recyclage-isopropanol-impression-3d-durable-30072026/",
+      "summary": "Röben UG est une entreprise innovante dans le secteur du recyclage, spécialisée dans le processus de récupération de l’isopropanol issu de l’impression 3D à la résine. Depuis 2023, l’entreprise propose à ses clients un service de recyclage complet : elle…",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Wed, 29 Jul 2026 22:00:25",
+      "fetchedAt": "2026-08-05T02:30:10.479392+00:00"
+    },
+    {
+      "id": "3dnatives-8572368385",
+      "source": "3Dnatives",
+      "title": "Alpine et Lacoste utilisent des structures réticulaires imprimées en 3D pour les sièges exclusifs de l’A290 Rallye",
+      "url": "https://www.3dnatives.com/alpine-et-lacoste-sieges-a290-rallye-3d-31072026/",
+      "summary": "Le constructeur automobile français Alpine et la marque de vêtements Lacoste ont dévoilé une version unique de l’Alpine A290 Rallye, baptisée « Beware of the Crocodile – Alpine Lacoste A290 Rallye ». À l’intérieur, les sièges de rallye intègrent des…",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Tue, 28 Jul 2026 22:00:45",
+      "fetchedAt": "2026-08-05T02:30:10.479508+00:00"
+    },
+    {
+      "id": "3dnatives-9666644659",
+      "source": "3Dnatives",
+      "title": "Débuter en impression 3D : comment choisir votre première imprimante 3D ?",
+      "url": "https://www.3dnatives.com/quelle-imprimante-3d-choisir-18032024/",
+      "summary": "Autrefois réservé aux professionnels et aux passionnés avec des notions techniques avancées, le monde de l’impression 3D est de plus en plus accessible ces dernières années. Les avancées technologiques et les progressions d’un point de vue logiciel ont fait baisser…",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Mon, 27 Jul 2026 22:01:59",
+      "fetchedAt": "2026-08-05T02:30:10.479653+00:00"
+    },
+    {
+      "id": "3dnatives-7228474191",
+      "source": "3Dnatives",
+      "title": "Silva.Builders et l’avenir de la construction durable",
+      "url": "https://www.3dnatives.com/silva-builders-construction-durable-27072026/",
+      "summary": "L’impression 3D dans le secteur de la construction est en constante évolution et englobe désormais un large éventail de technologies d’impression 3D, de matériaux et de domaines d’application. Outre les procédés d’extrusion plus traditionnels, qui utilisent des mélanges de béton…",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Sun, 26 Jul 2026 22:02:25",
+      "fetchedAt": "2026-08-05T02:30:10.479816+00:00"
+    },
+    {
+      "id": "3dnatives-4085197060",
+      "source": "3Dnatives",
+      "title": "Manual : le livre imprimé en 3D qui renferme son propre code d’impression",
+      "url": "https://www.3dnatives.com/livre-imprime-en-3d-24072026/",
+      "summary": "À travers ses lignes, Manual ne raconte pas une histoire traditionnelle. En y regardant de plus près, on découvre du G-code, le langage utilisé pour piloter les imprimantes 3D. Conçu par Studio Darius Ou en collaboration avec Benson Chong dans…",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Thu, 23 Jul 2026 22:00:28",
+      "fetchedAt": "2026-08-05T02:30:10.479925+00:00"
+    },
+    {
+      "id": "3dnatives-7304305683",
+      "source": "3Dnatives",
+      "title": "Les matériaux plastiques ignifuges et retardateurs de flamme pour la fabrication additive",
+      "url": "https://www.3dnatives.com/materiaux-plastiques-ignifuges-retardateurs-flamme-impression-3d-07042025/",
+      "summary": "Nous avons déjà abordé les différents matériaux ignifuges et retardateurs de flamme disponibles sur le marché de l’impression 3D, qui se déclinent sous diverses formes telles que les filaments, les résines ou les poudres. Conçus pour limiter ou empêcher la…",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Wed, 22 Jul 2026 22:00:08",
+      "fetchedAt": "2026-08-05T02:30:10.480034+00:00"
+    },
+    {
+      "id": "3dnatives-9874611333",
+      "source": "3Dnatives",
+      "title": "Meshy lève près de 400 millions de dollars et atteint une valorisation de 1,5 milliard",
+      "url": "https://www.3dnatives.com/meshy-leve-400-millions-dollars-21072026/",
+      "summary": "Le générateur de modèles 3D par IA Meshy a annoncé aujourd’hui avoir bouclé un tour de table de série B de près de 400 millions de dollars, assorti d’une valorisation de 1,5 milliard. Selon l’entreprise, il s’agit du plus important…",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Tue, 21 Jul 2026 15:47:35",
+      "fetchedAt": "2026-08-05T02:30:10.480149+00:00"
+    },
+    {
+      "id": "3d-printing-industry-3089478194",
+      "source": "3D Printing Industry",
+      "title": "TE Connectivity’s New 3D Printing Process for Catheter Shaft Jacketing",
+      "url": "https://3dprintingindustry.com/news/te-connectivitys-new-3d-printing-process-for-catheter-shaft-jacketing-253537/?utm_source=rss&utm_medium=rss&utm_campaign=te-connectivitys-new-3d-printing-process-for-catheter-shaft-jacketing",
+      "summary": "TE Connectivity has introduced an automated 3D printing process for producing catheter shafts, replacing a manual assembly step used across the industry. It was developed by the Advanced Technology Group in TE’s Medical business at the PROPELUS Prototype Center in Galway, Ireland. The step it replac...",
+      "industry": "medical",
+      "region": "Global",
+      "publishedAt": "Tue, 04 Aug 2026 09:30:08",
+      "fetchedAt": "2026-08-05T02:30:11.908720+00:00"
+    },
+    {
+      "id": "3d-printing-industry-8541858570",
+      "source": "3D Printing Industry",
+      "title": "America Makes selects 25 suppliers for $10.5M metal AM qualification program",
+      "url": "https://3dprintingindustry.com/news/america-makes-selects-25-suppliers-for-10-5m-metal-am-qualification-program-253527/?utm_source=rss&utm_medium=rss&utm_campaign=america-makes-selects-25-suppliers-for-10-5m-metal-am-qualification-program",
+      "summary": "America Makes and the National Center for Defense Manufacturing and Machining (NCDMM) have selected 25 project teams for a $10.5 million program intended to expand the US defense industrial base for metal additive manufacturing. The Joint Additive Qualification for Sustainment – Supplier Qualificati...",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Mon, 03 Aug 2026 10:43:13",
+      "fetchedAt": "2026-08-05T02:30:11.908849+00:00"
+    },
+    {
+      "id": "3d-printing-industry-834346914",
+      "source": "3D Printing Industry",
+      "title": "iAM3D’s New LPW Z2500 L-DED System: Technical Specifications and Pricing",
+      "url": "https://3dprintingindustry.com/news/iam3ds-new-lpw-z2500-l-ded-system-technical-specifications-and-pricing-253522/?utm_source=rss&utm_medium=rss&utm_campaign=iam3ds-new-lpw-z2500-l-ded-system-technical-specifications-and-pricing",
+      "summary": "Large-format Metal AM company iAM3D has launched the LPW Z2500, a laser directed energy deposition system (L-DED) with a 2000 × 2000 × 2500 mm build envelope. The machine is worth paying attention to for how many capabilities iAM3D is trying to consolidate into one enclosure. The LPW Z2500, the flag...",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Mon, 03 Aug 2026 08:49:12",
+      "fetchedAt": "2026-08-05T02:30:11.908960+00:00"
+    },
+    {
+      "id": "3d-printing-industry-1429768642",
+      "source": "3D Printing Industry",
+      "title": "3DEO Enters Insolvency, Puts Patents and Machinery Up for Auction",
+      "url": "https://3dprintingindustry.com/news/3deo-enters-insolvency-puts-patents-and-machinery-up-for-auction-253432/?utm_source=rss&utm_medium=rss&utm_campaign=3deo-enters-insolvency-puts-patents-and-machinery-up-for-auction",
+      "summary": "3DEO, the Torrance, California metal 3D printing company behind the patented Intelligent Layering process, has filed for insolvency and put its entire intellectual property (IP) portfolio up for sale. Insolvency Services Group, acting as assignee for the benefit of creditors under California law, is...",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Sat, 01 Aug 2026 07:31:08",
+      "fetchedAt": "2026-08-05T02:30:11.909053+00:00"
+    },
+    {
+      "id": "3d-printing-industry-6417195512",
+      "source": "3D Printing Industry",
+      "title": "Actble and Something Added 3D Print a Pointe Shoe Built to Last Five Times Longer",
+      "url": "https://3dprintingindustry.com/news/actble-and-something-added-3d-print-a-pointe-shoe-built-to-last-five-times-longer-253442/?utm_source=rss&utm_medium=rss&utm_campaign=actble-and-something-added-3d-print-a-pointe-shoe-built-to-last-five-times-longer",
+      "summary": "Actble, a German dancewear company founded by former ballet dancer Sophia Lindner, has built a modular pointe shoe with 3D printed inner soles that can be individually swapped out as they wear down, rather than requiring dancers to replace the entire shoe every 10 to 20 hours of use. The soles are m...",
+      "industry": "other",
+      "region": "Germany",
+      "publishedAt": "Sat, 01 Aug 2026 06:55:28",
+      "fetchedAt": "2026-08-05T02:30:11.909136+00:00"
+    },
+    {
+      "id": "3d-printing-industry-9275786932",
+      "source": "3D Printing Industry",
+      "title": "3iD Printing Bets on Automated Post-Processing to Scale Production Volumes",
+      "url": "https://3dprintingindustry.com/news/3id-printing-bets-on-automated-post-processing-to-scale-production-volumes-253451/?utm_source=rss&utm_medium=rss&utm_campaign=3id-printing-bets-on-automated-post-processing-to-scale-production-volumes",
+      "summary": "3iD Printing, a Belgian industrial 3D printing service provider, is installing an automated post-processing line supplied by Netherlands-based AM-Flow, integrating three systems, AM-Feed, AM-Vision and AM-Sort, to handle part feeding, identification and sorting without manual labeling. Closing the P...",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Sat, 01 Aug 2026 06:38:12",
+      "fetchedAt": "2026-08-05T02:30:11.909229+00:00"
+    },
+    {
+      "id": "3d-printing-industry-1148826612",
+      "source": "3D Printing Industry",
+      "title": "Fortastra taps Hadrian’s automated factories to speed up satellite production",
+      "url": "https://3dprintingindustry.com/news/fortastra-taps-hadrians-automated-factories-to-speed-up-satellite-production-253424/?utm_source=rss&utm_medium=rss&utm_campaign=fortastra-taps-hadrians-automated-factories-to-speed-up-satellite-production",
+      "summary": "Spacecraft developer Fortastra is turning to automated manufacturer Hadrian to help it build satellites faster. The two companies signed a memorandum of understanding (MOU) this week laying the groundwork for Hadrian’s precision machining and additive manufacturing capabilities to be applied to Fort...",
+      "industry": "aerospace",
+      "region": "Global",
+      "publishedAt": "Fri, 31 Jul 2026 12:42:29",
+      "fetchedAt": "2026-08-05T02:30:11.909345+00:00"
+    },
+    {
+      "id": "3d-printing-industry-3920021995",
+      "source": "3D Printing Industry",
+      "title": "New Operando X-Ray Method Could Give Metal 3D Printing a Real-Time Control Lever",
+      "url": "https://3dprintingindustry.com/news/new-operando-x-ray-method-could-give-metal-3d-printing-a-real-time-control-lever-253428/?utm_source=rss&utm_medium=rss&utm_campaign=new-operando-x-ray-method-could-give-metal-3d-printing-a-real-time-control-lever",
+      "summary": "Northwestern University‘s associate professor of mechanical engineering Tao Sun and collaborators have published new research showing that the atomic-level arrangement of liquid metal, not just cooling rate and temperature gradient, governs how grain structures form during laser additive manufacturi...",
+      "industry": "automotive",
+      "region": "Global",
+      "publishedAt": "Fri, 31 Jul 2026 12:21:22",
+      "fetchedAt": "2026-08-05T02:30:11.909455+00:00"
+    },
+    {
+      "id": "3d-printing-industry-3297570570",
+      "source": "3D Printing Industry",
+      "title": "Marine Corps X-FAB Saves Coast Guard Patrol Boats",
+      "url": "https://3dprintingindustry.com/news/marine-corps-x-fab-saves-coast-guard-patrol-boats-253447/?utm_source=rss&utm_medium=rss&utm_campaign=marine-corps-x-fab-saves-coast-guard-patrol-boats",
+      "summary": "U.S. Marines with 3rd Marine Logistics Group 3D printed a replacement part for a U.S. Coast Guard boat in South Korea on July 11, 2026 during the Combined Joint Logistics Over-the-Shore (CJLOTS) 26 exercise, turning a repair that would normally take two to three weeks into a same-day fix that cost a...",
+      "industry": "other",
+      "region": "Global",
+      "publishedAt": "Fri, 31 Jul 2026 11:47:23",
+      "fetchedAt": "2026-08-05T02:30:11.909545+00:00"
+    },
+    {
+      "id": "3d-printing-industry-6562245192",
+      "source": "3D Printing Industry",
+      "title": "RWTH Aachen releases open-source geometry library to reduce AM CAM memory requirements",
+      "url": "https://3dprintingindustry.com/news/rwth-aachen-releases-open-source-geometry-library-to-reduce-am-cam-memory-requirements-253474/?utm_source=rss&utm_medium=rss&utm_campaign=rwth-aachen-releases-open-source-geometry-library-to-reduce-am-cam-memory-requirements",
+      "summary": "The Institute Digital Additive Production (DAP) at RWTH Aachen University has released an open-source computational geometry library for developing and optimizing additive manufacturing CAM software. Called DAPComputationalGeometry, or DAP-CG, the C# library provides geometry-processing algorithms f...",
+      "industry": "education",
+      "region": "Global",
+      "publishedAt": "Fri, 31 Jul 2026 11:28:12",
+      "fetchedAt": "2026-08-05T02:30:11.909640+00:00"
+    }
+  ]
 }

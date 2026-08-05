@@ -1,10 +1,12 @@
 {
-  "fetchedAt": null,
-  "sources": ["3Dnatives", "3D Printing Industry", "Raise3D Blog", "UN Comtrade", "Wohlers Associates"],
+  "fetchedAt": "2026-08-05T02:30:19.363543+00:00",
+  "sources": [
+    "3Dnatives",
+    "3D Printing Industry",
+    "Raise3D Blog",
+    "Raise3D 中文博客"
+  ],
   "counts": {
-    "caseStudies": 0,
-    "headlines": 0,
-    "tradeStatsRecords": 0
-  },
-  "note": "首次部署占位,等待 GitHub Actions 首次跑批后填充实际数据"
+    "caseStudies": 22
+  }
 }
