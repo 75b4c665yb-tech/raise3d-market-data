@@ -42,9 +42,10 @@ GitHub Actions 页面 → "Refresh Market Data" → Run workflow
 
 ## 安全说明
 
-- 仓库**私有**,避免暴露抓取的案例摘要引发版权争议
+- 仓库**公开**(已从私有改为公开),因为主工具需通过 raw.githubusercontent.com 直接 fetch 数据
 - 数据仅为 metadata(title/url/summary/region/industry),不存全文版权内容
-- 摘要由脚本提取 HTML meta description 或 RSS summary,标注 source URL 供溯源
+- 摘要由脚本提取 HTML meta description 或 RSS summary(属合理引用),标注 source URL 供溯源
+- 若未来需要存放敏感数据(如客户名单、未公开规格),应另建私有仓库
 
 ## 14 天更新策略
 

@@ -8,5 +8,12 @@
   ],
   "counts": {
     "caseStudies": 22
+  },
+  "comparison": {
+    "fetchedAt": "2026-08-06T09:21:48.744Z",
+    "counts": {
+      "total": 71
+    },
+    "note": "manual curation; script only bumps fetchedAt as a refresh reminder"
   }
 }
