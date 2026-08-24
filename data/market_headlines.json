@@ -1,26 +1,16 @@
 {
-  "fetchedAt": "2026-08-05T02:28:38.037076+00:00",
-  "count": 2,
+  "fetchedAt": "2026-08-24T04:30:29.856575+00:00",
+  "count": 1,
   "items": [
     {
-      "id": "3d-printing-industry-6775806746",
+      "id": "3d-printing-industry-8654770292",
       "source": "3D Printing Industry",
-      "title": "America Makes selects 25 suppliers for $10.5M metal AM qualification program",
-      "url": "https://3dprintingindustry.com/news/america-makes-selects-25-suppliers-for-10-5m-metal-am-qualification-program-253527/?utm_source=rss&utm_medium=rss&utm_campaign=america-makes-selects-25-suppliers-for-10-5m-metal-am-qualification-program",
-      "publishedAt": "Mon, 03 Aug 2026 10:43:13",
+      "title": "Hadrian Raises $1.37B Series D, Valuing Automated Defense Manufacturer at $7.87B",
+      "url": "https://3dprintingindustry.com/news/hadrian-raises-1-37b-series-d-valuing-automated-defense-manufacturer-at-7-87b-253913/?utm_source=rss&utm_medium=rss&utm_campaign=hadrian-raises-1-37b-series-d-valuing-automated-defense-manufacturer-at-7-87b",
+      "publishedAt": "Wed, 19 Aug 2026 08:55:48",
       "region": "Global",
-      "value": 10.5,
-      "unit": "million"
-    },
-    {
-      "id": "3dnatives-7578432556",
-      "source": "3Dnatives",
-      "title": "Meshy lève près de 400 millions de dollars et atteint une valorisation de 1,5 milliard",
-      "url": "https://www.3dnatives.com/meshy-leve-400-millions-dollars-21072026/",
-      "publishedAt": "Tue, 21 Jul 2026 15:47:35",
-      "region": "Global",
-      "value": 400.0,
-      "unit": "million"
+      "value": 1.37,
+      "unit": "billion"
     }
   ]
 }
