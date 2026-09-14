@@ -1,16 +1,26 @@
 {
-  "fetchedAt": "2026-08-24T04:30:29.856575+00:00",
-  "count": 1,
+  "fetchedAt": "2026-09-14T07:35:08.187491+00:00",
+  "count": 2,
   "items": [
     {
-      "id": "3d-printing-industry-8654770292",
+      "id": "3d-printing-industry-9818915272",
       "source": "3D Printing Industry",
-      "title": "Hadrian Raises $1.37B Series D, Valuing Automated Defense Manufacturer at $7.87B",
-      "url": "https://3dprintingindustry.com/news/hadrian-raises-1-37b-series-d-valuing-automated-defense-manufacturer-at-7-87b-253913/?utm_source=rss&utm_medium=rss&utm_campaign=hadrian-raises-1-37b-series-d-valuing-automated-defense-manufacturer-at-7-87b",
-      "publishedAt": "Wed, 19 Aug 2026 08:55:48",
+      "title": "Tripo AI Lands 3 Billion Yuan, Unveils Quad-Topology Model",
+      "url": "https://3dprintingindustry.com/news/tripo-ai-lands-3-billion-yuan-unveils-quad-topology-model-254576/?utm_source=rss&utm_medium=rss&utm_campaign=tripo-ai-lands-3-billion-yuan-unveils-quad-topology-model",
+      "publishedAt": "Thu, 10 Sep 2026 10:53:41",
       "region": "Global",
-      "value": 1.37,
-      "unit": "billion"
+      "value": 3.0,
+      "unit": "Billion"
+    },
+    {
+      "id": "3dnatives-9124320337",
+      "source": "3Dnatives",
+      "title": "Le générateur de modèles 3D Tripo AI lève 3 milliards de yuans en séries B et B+",
+      "url": "https://www.3dnatives.com/tripo-ai-leve-3-milliards-de-yuans-07092026/",
+      "publishedAt": "Sun, 06 Sep 2026 22:00:56",
+      "region": "Global",
+      "value": 385.0,
+      "unit": "million"
     }
   ]
 }
