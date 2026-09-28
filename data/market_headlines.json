@@ -1,25 +1,45 @@
 {
-  "fetchedAt": "2026-09-14T07:35:08.187491+00:00",
-  "count": 2,
+  "fetchedAt": "2026-09-28T08:15:04.755438+00:00",
+  "count": 4,
   "items": [
     {
-      "id": "3d-printing-industry-9818915272",
+      "id": "3d-printing-industry-6585173219",
       "source": "3D Printing Industry",
-      "title": "Tripo AI Lands 3 Billion Yuan, Unveils Quad-Topology Model",
-      "url": "https://3dprintingindustry.com/news/tripo-ai-lands-3-billion-yuan-unveils-quad-topology-model-254576/?utm_source=rss&utm_medium=rss&utm_campaign=tripo-ai-lands-3-billion-yuan-unveils-quad-topology-model",
-      "publishedAt": "Thu, 10 Sep 2026 10:53:41",
+      "title": "Radian Forge Closes $2.5M Round to Support Maritime Industrial Base",
+      "url": "https://3dprintingindustry.com/news/radian-forge-closes-2-5m-round-to-support-maritime-industrial-base-255003/?utm_source=rss&utm_medium=rss&utm_campaign=radian-forge-closes-2-5m-round-to-support-maritime-industrial-base",
+      "publishedAt": "Fri, 25 Sep 2026 11:05:58",
       "region": "Global",
-      "value": 3.0,
-      "unit": "Billion"
+      "value": 2.5,
+      "unit": "million"
     },
     {
-      "id": "3dnatives-9124320337",
+      "id": "3dnatives-6075192795",
       "source": "3Dnatives",
-      "title": "Le générateur de modèles 3D Tripo AI lève 3 milliards de yuans en séries B et B+",
-      "url": "https://www.3dnatives.com/tripo-ai-leve-3-milliards-de-yuans-07092026/",
-      "publishedAt": "Sun, 06 Sep 2026 22:00:56",
+      "title": "Bambu Lab dévoile son premier graveur laser quelques jours après sa condamnation au profit de Stratasys",
+      "url": "https://www.3dnatives.com/graveur-laser-bambu-lab-220920263/",
+      "publishedAt": "Tue, 22 Sep 2026 14:55:41",
       "region": "Global",
-      "value": 385.0,
+      "value": 6.0,
+      "unit": "million"
+    },
+    {
+      "id": "3dnatives-7962925607",
+      "source": "3Dnatives",
+      "title": "Impossible Objects lève 40 millions de dollars : un boost pour le marché de la FA ?",
+      "url": "https://www.3dnatives.com/impossible-objects-levee-de-fonds-21092026/",
+      "publishedAt": "Sun, 20 Sep 2026 22:01:33",
+      "region": "Global",
+      "value": 40.0,
+      "unit": "million"
+    },
+    {
+      "id": "3dnatives-7827694637",
+      "source": "3Dnatives",
+      "title": "La fabrication additive dans les Hauts-de-France",
+      "url": "https://www.3dnatives.com/impression-3d-hauts-de-france-15092026/",
+      "publishedAt": "Mon, 14 Sep 2026 22:01:00",
+      "region": "Global",
+      "value": 6.0,
       "unit": "million"
     }
   ]
