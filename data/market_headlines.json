@@ -1,46 +1,26 @@
 {
-  "fetchedAt": "2026-09-28T08:15:04.755438+00:00",
-  "count": 4,
+  "fetchedAt": "2026-10-12T08:38:41.017296+00:00",
+  "count": 2,
   "items": [
     {
-      "id": "3d-printing-industry-6585173219",
+      "id": "3d-printing-industry-2342947982",
       "source": "3D Printing Industry",
-      "title": "Radian Forge Closes $2.5M Round to Support Maritime Industrial Base",
-      "url": "https://3dprintingindustry.com/news/radian-forge-closes-2-5m-round-to-support-maritime-industrial-base-255003/?utm_source=rss&utm_medium=rss&utm_campaign=radian-forge-closes-2-5m-round-to-support-maritime-industrial-base",
-      "publishedAt": "Fri, 25 Sep 2026 11:05:58",
+      "title": "6K Additive Signs US$27.4M Loan to Expand Powder Production",
+      "url": "https://3dprintingindustry.com/news/6k-additive-signs-us27-4m-loan-to-expand-powder-production-255525/?utm_source=rss&utm_medium=rss&utm_campaign=6k-additive-signs-us27-4m-loan-to-expand-powder-production",
+      "publishedAt": "Fri, 09 Oct 2026 10:04:42",
       "region": "Global",
-      "value": 2.5,
+      "value": 27.4,
       "unit": "million"
     },
     {
-      "id": "3dnatives-6075192795",
-      "source": "3Dnatives",
-      "title": "Bambu Lab dévoile son premier graveur laser quelques jours après sa condamnation au profit de Stratasys",
-      "url": "https://www.3dnatives.com/graveur-laser-bambu-lab-220920263/",
-      "publishedAt": "Tue, 22 Sep 2026 14:55:41",
+      "id": "3d-printing-industry-4602077140",
+      "source": "3D Printing Industry",
+      "title": "Global AM Market Shows 12% Growth to $4.5BN in Q2",
+      "url": "https://3dprintingindustry.com/news/global-am-market-shows-12-growth-to-4-5bn-in-q2-255451/?utm_source=rss&utm_medium=rss&utm_campaign=global-am-market-shows-12-growth-to-4-5bn-in-q2",
+      "publishedAt": "Wed, 07 Oct 2026 11:42:46",
       "region": "Global",
-      "value": 6.0,
-      "unit": "million"
-    },
-    {
-      "id": "3dnatives-7962925607",
-      "source": "3Dnatives",
-      "title": "Impossible Objects lève 40 millions de dollars : un boost pour le marché de la FA ?",
-      "url": "https://www.3dnatives.com/impossible-objects-levee-de-fonds-21092026/",
-      "publishedAt": "Sun, 20 Sep 2026 22:01:33",
-      "region": "Global",
-      "value": 40.0,
-      "unit": "million"
-    },
-    {
-      "id": "3dnatives-7827694637",
-      "source": "3Dnatives",
-      "title": "La fabrication additive dans les Hauts-de-France",
-      "url": "https://www.3dnatives.com/impression-3d-hauts-de-france-15092026/",
-      "publishedAt": "Mon, 14 Sep 2026 22:01:00",
-      "region": "Global",
-      "value": 6.0,
-      "unit": "million"
+      "value": 4.5,
+      "unit": "billion"
     }
   ]
 }
