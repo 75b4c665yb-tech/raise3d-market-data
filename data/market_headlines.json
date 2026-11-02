@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-10-12T08:38:41.017296+00:00",
+  "fetchedAt": "2026-11-02T08:54:43.951666+00:00",
   "count": 2,
   "items": [
     {
-      "id": "3d-printing-industry-2342947982",
+      "id": "3d-printing-industry-7313046484",
       "source": "3D Printing Industry",
-      "title": "6K Additive Signs US$27.4M Loan to Expand Powder Production",
-      "url": "https://3dprintingindustry.com/news/6k-additive-signs-us27-4m-loan-to-expand-powder-production-255525/?utm_source=rss&utm_medium=rss&utm_campaign=6k-additive-signs-us27-4m-loan-to-expand-powder-production",
-      "publishedAt": "Fri, 09 Oct 2026 10:04:42",
+      "title": "7,000 parts for a neutron machine: Freemelt wins ESS tungsten deal",
+      "url": "https://3dprintingindustry.com/news/7000-parts-for-a-neutron-machine-freemelt-wins-ess-tungsten-deal-256069/?utm_source=rss&utm_medium=rss&utm_campaign=7000-parts-for-a-neutron-machine-freemelt-wins-ess-tungsten-deal",
+      "publishedAt": "Fri, 30 Oct 2026 11:00:40",
       "region": "Global",
-      "value": 27.4,
+      "value": 28.0,
       "unit": "million"
     },
     {
-      "id": "3d-printing-industry-4602077140",
+      "id": "3d-printing-industry-3974230470",
       "source": "3D Printing Industry",
-      "title": "Global AM Market Shows 12% Growth to $4.5BN in Q2",
-      "url": "https://3dprintingindustry.com/news/global-am-market-shows-12-growth-to-4-5bn-in-q2-255451/?utm_source=rss&utm_medium=rss&utm_campaign=global-am-market-shows-12-growth-to-4-5bn-in-q2",
-      "publishedAt": "Wed, 07 Oct 2026 11:42:46",
+      "title": "Farsoon Files $479M Raise for New Manufacturing Services Expansion",
+      "url": "https://3dprintingindustry.com/news/farsoon-files-479m-raise-for-new-manufacturing-services-expansion-256091/?utm_source=rss&utm_medium=rss&utm_campaign=farsoon-files-479m-raise-for-new-manufacturing-services-expansion",
+      "publishedAt": "Fri, 30 Oct 2026 07:45:50",
       "region": "Global",
-      "value": 4.5,
+      "value": 3.91,
       "unit": "billion"
     }
   ]
