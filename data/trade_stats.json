@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-11-02T08:54:44.069742+00:00",
+  "fetchedAt": "2026-11-16T09:01:31.724614+00:00",
   "source": "UN Comtrade (public preview)",
-  "count": 40,
+  "count": 35,
   "items": [
     {
       "id": "847759-842-2025-0-X",
@@ -14,7 +14,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 98984348.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-842-2025-32-X",
@@ -27,7 +27,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 1962847.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-842-2025-36-X",
@@ -40,7 +40,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 52313.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-842-2025-40-X",
@@ -53,7 +53,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 10628031.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-842-2025-48-X",
@@ -66,11 +66,11 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 59802.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-276-2024-0-X",
-      "year": 2024,
+      "id": "847759-276-2025-0-X",
+      "year": 2025,
       "reporter": "德国",
       "reporterCode": "276",
       "partner": null,
@@ -78,38 +78,25 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 221517907.463,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 160164906.83,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-276-2024-31-X",
-      "year": 2024,
+      "id": "847759-276-2025-8-X",
+      "year": 2025,
       "reporter": "德国",
       "reporterCode": "276",
       "partner": null,
-      "partnerCode": "31",
+      "partnerCode": "8",
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 7174.489,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 16708.001,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-276-2024-32-X",
-      "year": 2024,
-      "reporter": "德国",
-      "reporterCode": "276",
-      "partner": null,
-      "partnerCode": "32",
-      "flow": null,
-      "flowCode": "X",
-      "hsCode": "847759",
-      "valueUsd": 52938.174,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
-    },
-    {
-      "id": "847759-276-2024-36-X",
-      "year": 2024,
+      "id": "847759-276-2025-36-X",
+      "year": 2025,
       "reporter": "德国",
       "reporterCode": "276",
       "partner": null,
@@ -117,12 +104,12 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 510305.21,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 889007.815,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-276-2024-40-X",
-      "year": 2024,
+      "id": "847759-276-2025-40-X",
+      "year": 2025,
       "reporter": "德国",
       "reporterCode": "276",
       "partner": null,
@@ -130,12 +117,25 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 3314695.955,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 2530298.492,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-251-2024-0-X",
-      "year": 2024,
+      "id": "847759-276-2025-48-X",
+      "year": 2025,
+      "reporter": "德国",
+      "reporterCode": "276",
+      "partner": null,
+      "partnerCode": "48",
+      "flow": null,
+      "flowCode": "X",
+      "hsCode": "847759",
+      "valueUsd": 286235.001,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
+    },
+    {
+      "id": "847759-251-2025-0-X",
+      "year": 2025,
       "reporter": "法国",
       "reporterCode": "251",
       "partner": null,
@@ -143,25 +143,12 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 84358345.321,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 37172209.81,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-251-2024-8-X",
-      "year": 2024,
-      "reporter": "法国",
-      "reporterCode": "251",
-      "partner": null,
-      "partnerCode": "8",
-      "flow": null,
-      "flowCode": "X",
-      "hsCode": "847759",
-      "valueUsd": 171706.671,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
-    },
-    {
-      "id": "847759-251-2024-12-X",
-      "year": 2024,
+      "id": "847759-251-2025-12-X",
+      "year": 2025,
       "reporter": "法国",
       "reporterCode": "251",
       "partner": null,
@@ -169,34 +156,47 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 249845.882,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 395308.582,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-251-2024-20-X",
-      "year": 2024,
+      "id": "847759-251-2025-36-X",
+      "year": 2025,
       "reporter": "法国",
       "reporterCode": "251",
       "partner": null,
-      "partnerCode": "20",
+      "partnerCode": "36",
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 742.513,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 1563.13,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-251-2024-24-X",
-      "year": 2024,
+      "id": "847759-251-2025-40-X",
+      "year": 2025,
       "reporter": "法国",
       "reporterCode": "251",
       "partner": null,
-      "partnerCode": "24",
+      "partnerCode": "40",
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 111463.54,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 19806.828,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
+    },
+    {
+      "id": "847759-251-2025-56-X",
+      "year": 2025,
+      "reporter": "法国",
+      "reporterCode": "251",
+      "partner": null,
+      "partnerCode": "56",
+      "flow": null,
+      "flowCode": "X",
+      "hsCode": "847759",
+      "valueUsd": 5831562.032,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-826-2025-0-X",
@@ -209,7 +209,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 10980231.244,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-826-2025-36-X",
@@ -222,7 +222,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 35033.607,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-826-2025-40-X",
@@ -235,7 +235,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 8394.347,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-826-2025-56-X",
@@ -248,7 +248,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 3740.155,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-826-2025-124-X",
@@ -261,11 +261,11 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 481421.047,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-392-2025-0-X",
-      "year": 2025,
+      "id": "847759-392-2024-0-X",
+      "year": 2024,
       "reporter": "日本",
       "reporterCode": "392",
       "partner": null,
@@ -273,12 +273,25 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 71473997.935,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 64751338.2,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-392-2025-76-X",
-      "year": 2025,
+      "id": "847759-392-2024-32-X",
+      "year": 2024,
+      "reporter": "日本",
+      "reporterCode": "392",
+      "partner": null,
+      "partnerCode": "32",
+      "flow": null,
+      "flowCode": "X",
+      "hsCode": "847759",
+      "valueUsd": 5358656.169,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
+    },
+    {
+      "id": "847759-392-2024-76-X",
+      "year": 2024,
       "reporter": "日本",
       "reporterCode": "392",
       "partner": null,
@@ -286,12 +299,25 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 251966.726,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 3536236.083,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-392-2025-156-X",
-      "year": 2025,
+      "id": "847759-392-2024-124-X",
+      "year": 2024,
+      "reporter": "日本",
+      "reporterCode": "392",
+      "partner": null,
+      "partnerCode": "124",
+      "flow": null,
+      "flowCode": "X",
+      "hsCode": "847759",
+      "valueUsd": 1639268.364,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
+    },
+    {
+      "id": "847759-392-2024-156-X",
+      "year": 2024,
       "reporter": "日本",
       "reporterCode": "392",
       "partner": null,
@@ -299,99 +325,8 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 16793780.52,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
-    },
-    {
-      "id": "847759-392-2025-203-X",
-      "year": 2025,
-      "reporter": "日本",
-      "reporterCode": "392",
-      "partner": null,
-      "partnerCode": "203",
-      "flow": null,
-      "flowCode": "X",
-      "hsCode": "847759",
-      "valueUsd": 30842.429,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
-    },
-    {
-      "id": "847759-392-2025-360-X",
-      "year": 2025,
-      "reporter": "日本",
-      "reporterCode": "392",
-      "partner": null,
-      "partnerCode": "360",
-      "flow": null,
-      "flowCode": "X",
-      "hsCode": "847759",
-      "valueUsd": 726703.866,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
-    },
-    {
-      "id": "847759-156-2025-0-X",
-      "year": 2025,
-      "reporter": "中国",
-      "reporterCode": "156",
-      "partner": null,
-      "partnerCode": "0",
-      "flow": null,
-      "flowCode": "X",
-      "hsCode": "847759",
-      "valueUsd": 229021014.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
-    },
-    {
-      "id": "847759-156-2025-8-X",
-      "year": 2025,
-      "reporter": "中国",
-      "reporterCode": "156",
-      "partner": null,
-      "partnerCode": "8",
-      "flow": null,
-      "flowCode": "X",
-      "hsCode": "847759",
-      "valueUsd": 8399.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
-    },
-    {
-      "id": "847759-156-2025-12-X",
-      "year": 2025,
-      "reporter": "中国",
-      "reporterCode": "156",
-      "partner": null,
-      "partnerCode": "12",
-      "flow": null,
-      "flowCode": "X",
-      "hsCode": "847759",
-      "valueUsd": 1381957.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
-    },
-    {
-      "id": "847759-156-2025-24-X",
-      "year": 2025,
-      "reporter": "中国",
-      "reporterCode": "156",
-      "partner": null,
-      "partnerCode": "24",
-      "flow": null,
-      "flowCode": "X",
-      "hsCode": "847759",
-      "valueUsd": 70554.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
-    },
-    {
-      "id": "847759-156-2025-31-X",
-      "year": 2025,
-      "reporter": "中国",
-      "reporterCode": "156",
-      "partner": null,
-      "partnerCode": "31",
-      "flow": null,
-      "flowCode": "X",
-      "hsCode": "847759",
-      "valueUsd": 62271.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 6647377.567,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-699-2025-0-X",
@@ -404,7 +339,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 6238060.981,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-699-2025-12-X",
@@ -417,7 +352,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 44349.606,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-699-2025-36-X",
@@ -430,7 +365,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 439843.6,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-699-2025-40-X",
@@ -443,7 +378,7 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 130.521,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
       "id": "847759-699-2025-50-X",
@@ -456,11 +391,11 @@
       "flowCode": "X",
       "hsCode": "847759",
       "valueUsd": 56005.925,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-076-2025-0-X",
-      "year": 2025,
+      "id": "847759-076-2024-0-X",
+      "year": 2024,
       "reporter": "巴西",
       "reporterCode": "076",
       "partner": null,
@@ -468,12 +403,12 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 1370552.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 991778.0,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-076-2025-32-X",
-      "year": 2025,
+      "id": "847759-076-2024-32-X",
+      "year": 2024,
       "reporter": "巴西",
       "reporterCode": "076",
       "partner": null,
@@ -481,12 +416,12 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 628274.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 244474.0,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-076-2025-152-X",
-      "year": 2025,
+      "id": "847759-076-2024-152-X",
+      "year": 2024,
       "reporter": "巴西",
       "reporterCode": "076",
       "partner": null,
@@ -494,25 +429,25 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 395695.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 124808.0,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-076-2025-170-X",
-      "year": 2025,
+      "id": "847759-076-2024-156-X",
+      "year": 2024,
       "reporter": "巴西",
       "reporterCode": "076",
       "partner": null,
-      "partnerCode": "170",
+      "partnerCode": "156",
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 9342.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 8641.0,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     },
     {
-      "id": "847759-076-2025-188-X",
-      "year": 2025,
+      "id": "847759-076-2024-188-X",
+      "year": 2024,
       "reporter": "巴西",
       "reporterCode": "076",
       "partner": null,
@@ -520,8 +455,8 @@
       "flow": null,
       "flowCode": "X",
       "hsCode": "847759",
-      "valueUsd": 148.0,
-      "fetchedAt": "2026-11-02T08:54:44.069742+00:00"
+      "valueUsd": 421509.0,
+      "fetchedAt": "2026-11-16T09:01:31.724614+00:00"
     }
   ]
 }
