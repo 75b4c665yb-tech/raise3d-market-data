@@ -1,46 +1,5 @@
 {
-  "fetchedAt": "2026-11-16T09:01:31.583441+00:00",
-  "count": 4,
-  "items": [
-    {
-      "id": "3d-printing-industry-4867827038",
-      "source": "3D Printing Industry",
-      "title": "UK Additive Manufacturing: Cambridge Sensotec on ensuring consistent component quality through measurement",
-      "url": "https://3dprintingindustry.com/news/uk-additive-manufacturing-cambridge-sensotec-on-ensuring-consistent-component-quality-through-measurement-256739/?utm_source=rss&utm_medium=rss&utm_campaign=uk-additive-manufacturing-cambridge-sensotec-on-ensuring-consistent-component-quality-through-measurement",
-      "publishedAt": "Mon, 16 Nov 2026 08:53:38",
-      "region": "Global",
-      "value": null,
-      "unit": ""
-    },
-    {
-      "id": "3d-printing-industry-4349208619",
-      "source": "3D Printing Industry",
-      "title": "Markforged’s $42.5M Sale to Stratasys Terminated Citing Regulatory Costs",
-      "url": "https://3dprintingindustry.com/news/markforgeds-42-5m-sale-to-stratasys-terminated-citing-regulatory-costs-256715/?utm_source=rss&utm_medium=rss&utm_campaign=markforgeds-42-5m-sale-to-stratasys-terminated-citing-regulatory-costs",
-      "publishedAt": "Mon, 16 Nov 2026 07:27:25",
-      "region": "Global",
-      "value": 42.5,
-      "unit": "million"
-    },
-    {
-      "id": "3d-printing-industry-9567002461",
-      "source": "3D Printing Industry",
-      "title": "‘Don’t try to sell printers’  HP’s François Minec on ADDMAN’s 81-machine expansion",
-      "url": "https://3dprintingindustry.com/news/dont-try-to-sell-printers-hps-francois-minec-on-addmans-81-machine-expansion-256680/?utm_source=rss&utm_medium=rss&utm_campaign=dont-try-to-sell-printers-hps-francois-minec-on-addmans-81-machine-expansion",
-      "publishedAt": "Sat, 14 Nov 2026 14:01:03",
-      "region": "Global",
-      "value": null,
-      "unit": ""
-    },
-    {
-      "id": "3d-printing-industry-192635729",
-      "source": "3D Printing Industry",
-      "title": "Xometry tops $1 billion revenue run rate in Q3",
-      "url": "https://3dprintingindustry.com/news/xometry-tops-1-billion-revenue-run-rate-in-q3-256653/?utm_source=rss&utm_medium=rss&utm_campaign=xometry-tops-1-billion-revenue-run-rate-in-q3",
-      "publishedAt": "Sat, 14 Nov 2026 06:15:21",
-      "region": "Global",
-      "value": 1.0,
-      "unit": "billion"
-    }
-  ]
+  "fetchedAt": "2026-11-30T11:06:24.732146+00:00",
+  "count": 0,
+  "items": []
 }
